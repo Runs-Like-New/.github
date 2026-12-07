@@ -16,11 +16,20 @@
 
 ## Shopify Products
 
-| Product | Category | Status | What It Does | Key Links |
-| --- | --- | --- | --- | --- |
-| **[Byline: Blog Authors &amp; Bios](https://runslikenew.org/byline/)** | Shopify App | **Live on Shopify App Store** | Unlimited custom Shopify blog authors, Organization brand profiles, reusable bio boxes, Compact credit inline bylines, editorial reviewers, bulk assignment, and `Person` / `Organization` / `reviewedBy` JSON-LD—without extra Shopify staff accounts (`$7.99/mo` or `$79.99/yr`, 7-day trial, EN/DE/ES/FR/JA). | [App Store](https://apps.shopify.com/byline) · [Setup](https://runslikenew.org/byline/getting-started/) · [SEO Guide](https://runslikenew.org/byline/author-seo/) · [Changelog](https://runslikenew.org/byline/changelog/) · [Privacy](https://runslikenew.org/byline/privacy/) |
-| **[PDFport: PDF Embed &amp; Library](https://runslikenew.org/pdfport/)** | Shopify App | **Live preview** *(pre-submission)* | Product spec sheets, size charts, setup manuals, Smart 4:3 graphic covers, searchable inside-PDF document libraries, printable QR tear sheets, SKU/rule auto-matching, `DigitalDocument` JSON-LD, and server-side B2B / customer-tag gating stored natively in Shopify Files (EN/DE/ES/FR/JA). | [Overview](https://runslikenew.org/pdfport/) · [Setup &amp; Support](https://runslikenew.org/pdfport/support/) · [Changelog](https://runslikenew.org/pdfport/changelog/) · [Privacy &amp; DPA](https://runslikenew.org/pdfport/privacy/) |
-| **[Limina](https://runslikenew.org/limina/)** | Shopify Theme | **Docs &amp; support live** *(Theme Store in preparation)* | Editorial Online Store 2.0 theme shipping five presets (*Limina, Dayhaze, Clearform, Milkglass, Latehour*) on one shared codebase with native metafield Product Facts, comparison tables, Request-a-Quote B2B project lists, and verified 54-run cold-cache Lighthouse `13.5.0` performance on a 2,024-product catalog. | [Overview](https://runslikenew.org/limina/) · [Performance Benchmark](https://runslikenew.org/limina/performance-benchmark/) · [Docs](https://runslikenew.org/limina/docs/) · [Changelog](https://runslikenew.org/limina/changelog/) · [Support](https://runslikenew.org/limina/support/) |
+### [Byline: Blog Authors &amp; Bios](https://runslikenew.org/byline/) — Shopify App · **Live on Shopify App Store**
+Unlimited custom Shopify blog authors, Organization brand profiles, reusable bio boxes, Compact credit inline bylines, editorial reviewers, bulk post assignment, and `Person` / `Organization` / `reviewedBy` JSON-LD without extra Shopify staff accounts (`$7.99/mo` or `$79.99/yr`, 7-day trial, EN/DE/ES/FR/JA).
+
+[Shopify App Store](https://apps.shopify.com/byline) · [Product Overview](https://runslikenew.org/byline/) · [Setup Guide](https://runslikenew.org/byline/getting-started/) · [Author SEO Guide](https://runslikenew.org/byline/author-seo/) · [Changelog](https://runslikenew.org/byline/changelog/) · [Privacy](https://runslikenew.org/byline/privacy/)
+
+### [PDFport: PDF Embed &amp; Library](https://runslikenew.org/pdfport/) — Shopify App · **Live preview** *(pre-submission)*
+Product spec sheets, size charts, setup manuals, Smart 4:3 graphic covers, searchable inside-PDF document libraries, printable QR tear sheets, SKU/rule auto-matching, `DigitalDocument` JSON-LD, and server-side B2B / customer-tag gating stored natively in Shopify Files (EN/DE/ES/FR/JA).
+
+[Product Overview](https://runslikenew.org/pdfport/) · [Setup &amp; Support](https://runslikenew.org/pdfport/support/) · [B2B Manual Library Guide](https://runslikenew.org/pdfport/b2b-manual-library/) · [Changelog](https://runslikenew.org/pdfport/changelog/) · [Privacy &amp; DPA](https://runslikenew.org/pdfport/privacy/)
+
+### [Limina](https://runslikenew.org/limina/) — Shopify Theme · **Docs &amp; support live** *(Theme Store in preparation)*
+Editorial Online Store 2.0 theme shipping five presets (*Limina, Dayhaze, Clearform, Milkglass, Latehour*) on one shared codebase with native metafield Product Facts, comparison tables, Request-a-Quote B2B project lists, and a published 54-run cold-cache Lighthouse `13.5.0` benchmark on a 2,024-product catalog.
+
+[Theme Overview](https://runslikenew.org/limina/) · [Performance Benchmark](https://runslikenew.org/limina/performance-benchmark/) · [Documentation](https://runslikenew.org/limina/docs/) · [Changelog](https://runslikenew.org/limina/changelog/) · [Support](https://runslikenew.org/limina/support/)
 
 ---
 
