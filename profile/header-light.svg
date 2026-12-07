@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 156" role="img" aria-label="Runs Like New — Independent Shopify Apps &amp; Themes">
+  <rect x="0.75" y="0.75" width="878.5" height="154.5" rx="18" fill="#F8FAF9" stroke="#D5DFE0" stroke-width="1.5"/>
+  <rect x="34" y="38" width="80" height="80" rx="17.5" fill="#F5B30B"/>
+  <g transform="translate(34 38) scale(1.25)">
+    <g transform="translate(-2 0)" fill="#E3D7C3">
+      <circle cx="42.8" cy="11.2" r="5.6"/>
+      <path d="M23.4 17.4c-1.9 0-3.6 1.1-4.4 2.8l-3.7 7.6a3.4 3.4 0 0 0 6.1 3l2.9-6h5.5l-7.2 13.4H11.4a3.5 3.5 0 1 0 0 7h12.6c1.5 0 2.9-.8 3.6-2.2l2.1-3.9 6.5 4.7-4.5 10.6a3.6 3.6 0 1 0 6.6 2.8l5.6-13.2a4.1 4.1 0 0 0-1.5-5l-6.1-4.5 4.4-8.2 3.6 5.4a3.5 3.5 0 0 0 4.9 1l6.2-4.1a3.4 3.4 0 1 0-3.7-5.7l-3.6 2.3-4.1-6.1a4.6 4.6 0 0 0-3.8-2H23.4z"/>
+    </g>
+    <g fill="#FFFFFF">
+      <circle cx="42.8" cy="11.2" r="5.6"/>
+      <path d="M23.4 17.4c-1.9 0-3.6 1.1-4.4 2.8l-3.7 7.6a3.4 3.4 0 0 0 6.1 3l2.9-6h5.5l-7.2 13.4H11.4a3.5 3.5 0 1 0 0 7h12.6c1.5 0 2.9-.8 3.6-2.2l2.1-3.9 6.5 4.7-4.5 10.6a3.6 3.6 0 1 0 6.6 2.8l5.6-13.2a4.1 4.1 0 0 0-1.5-5l-6.1-4.5 4.4-8.2 3.6 5.4a3.5 3.5 0 0 0 4.9 1l6.2-4.1a3.4 3.4 0 1 0-3.7-5.7l-3.6 2.3-4.1-6.1a4.6 4.6 0 0 0-3.8-2H23.4z"/>
+    </g>
+  </g>
+  <text x="140" y="71" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.6" fill="#142D32">Runs Like New</text>
+  <text x="140" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="500" fill="#465D61">Independent Shopify Online Store 2.0 apps &amp; themes · Byline · PDFport · Limina</text>
+  <text x="140" y="125" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" fill="#08696C">https://runslikenew.org</text>
+</svg>
